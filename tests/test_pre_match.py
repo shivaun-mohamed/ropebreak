@@ -6,6 +6,11 @@ from src.pre_match.pre_match_frontend import (
 )
 
 
+
+# FRONTEND TESTS:
+
+
+# Getters for match type
 def test_get_primary_match_type_returns_primary_types():
     match_data = {"primary_match_type": ["Singles", "Tag Team"]}
 
@@ -17,7 +22,7 @@ def test_get_secondary_match_type_returns_secondary_types():
 
     assert get_secondary_match_type(match_data) == ["Normal Match", "TLC"]
 
-
+# Match display / formatting for user
 def test_display_primary_match_type_puts_each_type_on_a_new_line():
     primary_types = ["Singles", "Tag Team"]
 

@@ -138,7 +138,7 @@ Template:
 - Read the choice
 - Check whether it matches wrestler in roster
 - If that wrestler's ID or name is already selected, explain and prompt again
-- If that wreslter's ID or name is unavailable, explain and prompt again
+- If that wrestler's ID or name is unavailable, explain and prompt again
 - Return selected wrestler's record
 
 #### Count the number of wrestlers the user can choose based on primary match type
