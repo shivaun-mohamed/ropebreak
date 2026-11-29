@@ -244,3 +244,28 @@ Examples:
 Template:
 - Create the instruction string
 - Return the string
+
+
+## Backend:
+
+### Record confirmed pre-match selections
+
+Assumption for this first backend function: the match setup is represented as a dictionary with the keys `primary_match_type`, `secondary_match_type`, `wrestler_1`, and `wrestler_2`. Each wrestler key holds one selected Wrestler record, including its initial dynamic stats.
+
+Signature:
+create_match_setup: (String, String, List[Wrestler]) -> Dictionary
+
+Purpose:
+Create and return a match setup containing the confirmed primary match type, secondary match type, and selected wrestlers so the next phase can use them
+
+Examples:
+- Given "Singles", "Normal Match", and a list containing Bret Hart's and Andre the Giant's wrestler records, return a dictionary whose `primary_match_type` is "Singles", whose `secondary_match_type` is "Normal Match", whose `wrestler_1` is Bret Hart's record, and whose `wrestler_2` is Andre the Giant's record
+
+Template:
+- Read the confirmed primary match type
+- Read the confirmed secondary match type
+- Read the selected wrestler records
+- Put the first selected wrestler record in `wrestler_1`
+- Put the second selected wrestler record in `wrestler_2`
+- Create a dictionary with both match types and both wrestler records
+- Return the match setup dictionary
