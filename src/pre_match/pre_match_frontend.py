@@ -37,3 +37,27 @@ def get_secondary_match_type(match_data):
     return match_data["secondary_match_type"]
 
 
+
+# prompts for user match input
+def prompt_primary_match_selection(primary_match_types):
+
+    match = input("Select a Match: ")
+
+
+    while match not in primary_match_types:
+        print("Match does not exist.")
+        match = input("Select a Match: ")
+
+    return match
+
+def prompt_secondary_match_selection(secondary_match_types):
+
+    match = input("Select a Match Type: ")
+
+    while match not in secondary_match_types:
+        print("Match Type does not exist.")
+        match = input("Select a Match Type: ")
+
+    return match
+
+
